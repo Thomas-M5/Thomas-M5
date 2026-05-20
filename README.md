@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Thomas 😉
 
-<!--
-**Thomas-M5/Thomas-M5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a beginner programmer currently finishing the IB Diploma Programme.  
+Right now, I'm mainly focused on learning:
 
-Here are some ideas to get you started:
+- Python fundamentals and automation
+- HTML and basic web development
+- Working with the command line
+- Problem-solving and logical thinking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Current Goals
+
+- Build more small projects
+- Learn CSS and JavaScript
+- Improve my Git and GitHub workflow
+- Explore software development further
+
+---
+
+## Tools & Technologies
+
+- Python
+- HTML
+- GitHub
+- Windows CMD
+
+---
+
+## Currently Working On
+
+- School/IB-related projects
+- Learning better coding practices
+
+---
+
+## Beginner Developer Journey
+
+I'm still at the start of my programming journey, but I'm consistently learning and experimenting with new ideas and projects.
